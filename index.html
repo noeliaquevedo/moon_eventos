@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moon Eventos</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Íconos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <header>
+    <img src="img/logo.jpg" alt="Logo Moon Eventos">
+  </header>
+
+  <nav class="navbar navbar-expand-lg navbar-dark justify-content-center">
+    <ul class="navbar-nav">
+      <li class="nav-item mx-2"><a class="nav-link btn-nav active" href="index.html">Inicio</a></li>
+      <li class="nav-item mx-2"><a class="nav-link btn-nav" href="eventos.html">Eventos</a></li>
+      <li class="nav-item mx-2"><a class="nav-link btn-nav" href="observaciones.html">Observaciones</a></li>
+      <li class="nav-item mx-2"><a class="nav-link btn-nav" href="experiencias.html">Experiencias</a></li>
+    </ul>
+  </nav>
+
+  <section class="mt-4">
+    <div id="carouselMoon" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="img/evento1.jpg" class="d-block w-100 rounded" alt="Evento 1">
+        </div>
+        <div class="carousel-item">
+          <img src="img/evento2.jpg" class="d-block w-100 rounded" alt="Evento 2">
+        </div>
+        <div class="carousel-item">
+          <img src="img/evento3.jpg" class="d-block w-100 rounded" alt="Evento 3">
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselMoon" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselMoon" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </section>
+
+  
+  <section class="equipo py-5">
+    <div class="container text-center">
+      <h2 class="mb-5">Nuestro Equipo</h2>
+      <div class="row justify-content-center">
+
+        <!-- Valentina -->
+        <div class="col-md-4 mb-4">
+          <div class="card border-0 shadow-sm">
+            <img src="img/persona1.jpg" class="card-img-top" alt="Valentina Moretti">
+            <div class="card-body">
+              <h5 class="card-title">Valentina Moretti</h5>
+              <a href="#" class="btn btn-moon">Información</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leandro -->
+        <div class="col-md-4 mb-4">
+          <div class="card border-0 shadow-sm">
+            <img src="img/persona2.jpg" class="card-img-top" alt="Leandro Varela">
+            <div class="card-body">
+              <h5 class="card-title">Leandro Varela</h5>
+              <a href="#" class="btn btn-moon">Información</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Isabella -->
+        <div class="col-md-4 mb-4">
+          <div class="card border-0 shadow-sm">
+            <img src="img/persona3.jpg" class="card-img-top" alt="Isabella Marín">
+            <div class="card-body">
+              <h5 class="card-title">Isabella Marín</h5>
+              <a href="#" class="btn btn-moon">Información</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="text-center py-4">
+    <a href="cliente.html" class="btn-moon">Solicitar turno</a>
+  </div>
+
+  
+  <footer class="footer py-4 mt-auto bg-bordo text-white">
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-4 mb-3">
+          <h6>Acerca de nosotros</h6>
+          <p>Quiénes somos<br>Valores y estilo</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h6>Ayuda</h6>
+          <p>Preguntas frecuentes<br>Política de privacidad</p>
+        </div>
+        <div class="col-md-4">
+          <h6>Contacto</h6>
+          <p><i class="bi bi-telephone"></i> +54 264 512-8390<br>
+             <i class="bi bi-instagram"></i> moon.eventos<br>
+             <i class="bi bi-envelope"></i> moon_eventos@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  
+<div class="modal fade" id="modalEvento" tabindex="-1" aria-labelledby="modalEventoLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="background-color:#B46962; color:#fff; border-radius:20px;">
+      <div class="modal-header border-0">
+        <h5 class="modal-title fw-bold" id="modalEventoLabel">Detalles del evento</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body text-center">
+        <h4 class="fw-bold">Boda Glamour</h4>
+        <p>30 de agosto</p>
+        <p>Salón “Vicoe” - San Juan</p>
+        <p>Incluye catering y DJ.</p>
+      </div>
+      <div class="modal-footer border-0 justify-content-center">
+        <button type="button" class="btn-moon" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn-moon">Reservar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
